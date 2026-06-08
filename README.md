@@ -2,7 +2,7 @@
 
 A real-time collaborative pixel art canvas where multiple users can draw together simultaneously — inspired by Reddit's r/place.
 
-**[Live Demo →](pixel-canvas-production-ed55.up.railway.app)** <!-- replace with your Railway URL -->
+**[Live Demo →](https://pixel-canvas-production-ed55.up.railway.app/)** <!-- replace with your Railway URL -->
 
 ![Pixel Canvas Demo](https://via.placeholder.com/800x400/0f0f11/7c6fff?text=Add+a+GIF+of+your+canvas+here)
 
